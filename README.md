@@ -16,7 +16,7 @@ A secure, scalable, and role-based backend API for a ride booking system, inspir
 ## Project Overview
 The Ride Booking System is a RESTful API designed to facilitate ride-hailing services with distinct roles: riders, drivers, and admins. It includes JWT-based authentication, role-based authorization, and comprehensive ride management logic. The system ensures secure password hashing, modular architecture, and proper handling of edge cases for a production-ready solution.
 
-## **Live API**: [Your API deployment link will be added here]
+## **Live API**: [https://ride-booking-backend-beta.vercel.app/](https://ride-booking-backend-beta.vercel.app/)
 ## Admin Password for admin actions
 ```
 {
@@ -121,11 +121,11 @@ The API follows RESTful conventions and is documented with detailed endpoints. B
 - `GET /api/fare/estimate`: Estimate ride fare.
 - `GET /api/health`: Check server status.
 
-**Full Documentation**: Use tools like Postman or Swagger to explore all endpoints at [Your API URL].
+**Full Documentation**: Use tools like Postman or Swagger to explore all endpoints at [https://ride-booking-backend-beta.vercel.app/](https://ride-booking-backend-beta.vercel.app/).
 
 **Example Request** (Ride Request):
 ```bash
-curl -X POST [your-api-url]/api/rides/request \
+curl -X POST https://ride-booking-backend-beta.vercel.app/api/rides/request \
 -H "Authorization: Bearer <your_jwt_token>" \
 -H "Content-Type: application/json" \
 -d '{
