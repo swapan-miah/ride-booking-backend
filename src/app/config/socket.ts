@@ -7,12 +7,7 @@ let io: SocketIOServer;
 export function initializeSocket(server: HTTPServer) {
   io = new SocketIOServer(server, {
     cors: {
-      origin: [
-        "https://ride-sharing-pro.netlify.app",
-        "http://localhost:5173",
-        "https://ride-sharing-pro.vercel.app",
-        "https://ride-sharing-pro.surge.sh",
-      ],
+      origin: true, // Allow all origins
       credentials: true,
     },
   });

@@ -20,12 +20,7 @@ app.use(express.json());
 // CORS Options
 
 const corsOptions = {
-  origin: [
-    "https://ride-sharing-pro.netlify.app",
-    "http://localhost:5173",
-    "https://ride-sharing-pro.vercel.app",
-    "https://ride-sharing-pro.surge.sh",
-  ],
+  origin: true, // Allow all origins
   credentials: true, // Allows credentials like cookies to be sent
 };
 
